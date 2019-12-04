@@ -2,11 +2,11 @@ Welcome to the My-Project-Management-Artifacts wiki!
 
 List of templates:
 
-1. Initiation
+# Initiation
 * Charter
 * Stakeholder Register
-1. Planning
-* Stakeholder Analysis
+* Planning
+# Stakeholder Analysis
 * Timeline
 * DAIR-L Log (Decisions, Action Items, Issues, Risks, Lessons Learned)
 * Roles and Responsibilities
@@ -16,12 +16,12 @@ List of templates:
 * WBS Dictionary
 * Vacation Tracker
 * Solution Architecture
-1. Execution
+# Execution
 * Agile tracker
 * Status report
-1. Monitoring and Controlling
+# Monitoring and Controlling
 * Change Request
-1. Closing
+# Closing
 * Stakeholder sign-off
 * Procurement closure
 * Handover to operations team
